@@ -81,3 +81,18 @@ clean-machine deployment or a real sign-out/reboot test.
 The private installed deployment was checked separately; no private
 configuration, credentials, memory data or operational receipts are included
 in this fork. GitHub Actions records the CI outcome for the pushed commit.
+
+## Upstream sync verification: 2026-11-29
+
+The fork was merged with official v3.6.5. Its core Rust source, Cargo files
+and hook bundle match that tag; the existing Windows companion was retained.
+The original upstream README was refreshed byte-for-byte from v3.6.5.
+
+On this Windows host, all 16 isolated companion regression tests passed.
+All 11 Python files and 12 PowerShell files parsed, the C# tray compiled,
+and `install.ps1 -Plan` performed no writes. These checks do not establish a
+clean-machine deployment or a real sign-out/reboot test.
+
+The private installed deployment was checked separately; no private
+configuration, credentials, memory data or operational receipts are included
+in this fork. GitHub Actions records the CI outcome for the pushed commit.
